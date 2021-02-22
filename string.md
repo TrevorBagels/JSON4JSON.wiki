@@ -1,4 +1,3 @@
-# String
 The string type is the default type for when a type isn't supplied to a property in the rules file. 
 
 ## Rules
