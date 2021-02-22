@@ -1,5 +1,3 @@
-# Units
-
 Units are not a valid DataType, but rather a category for several other DataTypes. Unit types allow for automatic unit conversion, for instance, converting a config file where every distance measurement looks like this
 ```json
 {
