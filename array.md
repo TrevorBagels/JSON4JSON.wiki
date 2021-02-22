@@ -1,4 +1,3 @@
-# array
 The `array` type, or list, is used for, as the name implies, lists/arrays (really it's just lists, it doesn't do NumPy arrays yet.) Multi-dimensional lists *are* supported. 
 
 ## Rules
