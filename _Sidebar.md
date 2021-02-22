@@ -1,4 +1,7 @@
-# Data Types
+# Documentation
+* [Home](https://github.com/TrevorBagels/JSON4JSON/wiki/)
+
+## Data Types
 * basics
   * [object](https://github.com/TrevorBagels/JSON4JSON/wiki/Object)
   * [string](https://github.com/TrevorBagels/JSON4JSON/wiki/String)
