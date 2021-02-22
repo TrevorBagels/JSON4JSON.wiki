@@ -1,4 +1,3 @@
-# time
 `time` represents time in seconds.
 
 ## units
