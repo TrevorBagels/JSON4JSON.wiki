@@ -1,11 +1,11 @@
 # Data Types
 * basics
-  * [object](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [string](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [number](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [any](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [bool](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [array](https://github.com/TrevorBagels/JSON4JSON/wiki)
+  * [object](https://github.com/TrevorBagels/JSON4JSON/wiki/Object)
+  * [string](https://github.com/TrevorBagels/JSON4JSON/wiki/String)
+  * [number](https://github.com/TrevorBagels/JSON4JSON/wiki/Number)
+  * [any](https://github.com/TrevorBagels/JSON4JSON/wiki/Any)
+  * [bool](https://github.com/TrevorBagels/JSON4JSON/wiki/Bool)
+  * [array](https://github.com/TrevorBagels/JSON4JSON/wiki/Array)
 * units
-  * [time](https://github.com/TrevorBagels/JSON4JSON/wiki)
-  * [distance](https://github.com/TrevorBagels/JSON4JSON/wiki)
+  * [time](https://github.com/TrevorBagels/JSON4JSON/wiki/Time)
+  * [distance](https://github.com/TrevorBagels/JSON4JSON/wiki/Distance)
