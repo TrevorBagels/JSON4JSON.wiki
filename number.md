@@ -1,4 +1,3 @@
-# number
 The number type is used for numbers, both floating and integer. 
 
 ## Rules
