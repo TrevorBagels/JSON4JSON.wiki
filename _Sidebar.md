@@ -1,6 +1,6 @@
 # Documentation
 * [Home](https://github.com/TrevorBagels/JSON4JSON/wiki/)
-
+* [Rules](https://github.com/TrevorBagels/JSON4JSON/wiki/Rules)
 ## Data Types
 * basics
   * [object](https://github.com/TrevorBagels/JSON4JSON/wiki/Object)
