@@ -1,2 +1,1 @@
-# any
 The `any` type is for types that might not be implemented yet. If a type is specified for a property, but it doesn't match any of the supported types, it will become the `any` type. There are no rules for this type.
