@@ -1,5 +1,3 @@
-# distance
-
 `distance` represents distance, and by default is converted to meters.
 
 ## units
