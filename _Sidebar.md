@@ -6,6 +6,6 @@
   * [any](https://github.com/TrevorBagels/JSON4JSON/wiki/Any)
   * [bool](https://github.com/TrevorBagels/JSON4JSON/wiki/Bool)
   * [array](https://github.com/TrevorBagels/JSON4JSON/wiki/Array)
-* units
+* [units](https://github.com/TrevorBagels/JSON4JSON/wiki/Units)
   * [time](https://github.com/TrevorBagels/JSON4JSON/wiki/Time)
   * [distance](https://github.com/TrevorBagels/JSON4JSON/wiki/Distance)
