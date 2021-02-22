@@ -14,4 +14,4 @@ Rules are used to configure how a JSON file should be loaded.
 }
 ```
 
-This will set the logging level to 0 (default is 5, which shows only warnings and errors), which logs just about everything. It will also set the default time units to seconds (this doesn't affect distance, since object/dictionary overrides are merged together)
+This will set the logging level to 0 (default is 5, which shows only warnings and errors), which logs just about everything. It will also set the default time units to seconds (this doesn't affect distance, since object/dictionary overrides are merged together.)
