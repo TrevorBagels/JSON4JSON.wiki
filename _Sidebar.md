@@ -12,3 +12,6 @@
 * [units](https://github.com/TrevorBagels/JSON4JSON/wiki/Units)
   * [time](https://github.com/TrevorBagels/JSON4JSON/wiki/Time)
   * [distance](https://github.com/TrevorBagels/JSON4JSON/wiki/Distance)
+## Variable Types
+* $prompt
+* $arg
