@@ -1,6 +1,6 @@
 For the sake of being able to understand the documentation and the program itself, here are some words with contextual definitions.
 
-* Property: Represents a key-value pair within an object.
+* Property: Represents a key-value pair within an object/dictionary.
   * Property Name: The key of the property
   * Property, or property value: The value of the property
 
