@@ -2,7 +2,7 @@ For the sake of being able to understand the documentation and the program itsel
 
 * Property: Represents a key-value pair within an object/dictionary.
   * Property Name: The key of the property
-  * Property, or property value: The value of the property
+  * Property, or property value, sometimes referred to as "data": The value of the property
 
 * Rules file: A file containing a dictionary of property names and rulesets for a particular configuration.
 * Rules: Generally refers to a dictionary of property names and rulesets. 
