@@ -8,3 +8,5 @@ For the sake of being able to understand the documentation, here are some words 
 * Rules: Generally refers to a dictionary of property names and rulesets. 
 * Ruleset: A set of rules for a given property (`{"t": "string", "d": "hello world", "r": true}`)
 * Rule: A rule within a given ruleset. (`"t": "string"` or `"d": "hello world"`)
+
+* DataType: Refers to a valid DataType, such as "string", "number", "distance", or "object".
