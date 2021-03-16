@@ -2,4 +2,4 @@ The object type is the overall structure of everything in JSON4JSON. You can spe
 
 ## Rules
 
-* `rules`: The rules for this object. This is where you list new properties that are required in the object.
+* `rules` (dictionary): The rules for this object. This is where you list new properties that are required in the object.
