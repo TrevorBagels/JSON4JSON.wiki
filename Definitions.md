@@ -1,0 +1,10 @@
+For the sake of being able to understand the documentation, here are some words with contextual definitions.
+
+* Property: Represents a key-value pair within an object.
+  * Property Name: The key of the property
+  * Property, or property value: The value of the property
+
+* Rules file: A file containing a dictionary of property names and rulesets for a particular configuration.
+* Rules: Generally refers to a dictionary of property names and rulesets. 
+* Ruleset: A set of rules for a given property (`{"t": "string", "d": "hello world", "r": true}`)
+* Rule: A rule within a given ruleset. (`"t": "string"` or `"d": "hello world"`)
