@@ -1,4 +1,4 @@
-For the sake of being able to understand the documentation, here are some words with contextual definitions.
+For the sake of being able to understand the documentation and the program itself, here are some words with contextual definitions.
 
 * Property: Represents a key-value pair within an object.
   * Property Name: The key of the property
